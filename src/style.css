@@ -1,0 +1,5 @@
+@import 'tailwindcss';
+
+.index{
+  @apply bg-blue-500;
+}
